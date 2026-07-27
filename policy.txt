@@ -1,4 +1,22 @@
-We do not collect any type of data in com.sipwithrishabh.sipcalculator
+# Privacy Policy
 
+**Effective Date:** 28-07-2026
 
-- Locasip Solutions (StepUp-SIP Calculator App)
+Thank you for using **StepUp – SIP Calculator** by **Locasip Solutions**.
+
+We respect your privacy. **StepUp – SIP Calculator** (`com.sipwithrishabh.sipcalculator`) does **not collect, store, transmit, or share any personal or non-personal user data**.
+
+This app:
+
+* Does not require user registration or sign-in.
+* Does not collect personal information.
+* Does not track user activity.
+* Does not share data with third parties.
+
+If this policy changes in the future, an updated version will be made available.
+
+**Developer:**
+Locasip Solutions
+
+If you have any questions about this Privacy Policy, you may contact us using the contact information provided on the app's store listing.
+
