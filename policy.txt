@@ -1,3 +1,4 @@
-We do not collect any type of data
+We do not collect any type of data in com.sipwithrishabh.sipcalculator
+
 
 - Locasip Solutions (StepUp-SIP Calculator App)
